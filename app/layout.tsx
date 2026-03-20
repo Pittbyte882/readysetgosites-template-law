@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { siteConfig } from "@/config/site"
 import { Playfair_Display, Inter } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
@@ -16,26 +17,8 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: 'Sterling Law Group | Distinguished Legal Representation',
-  description: 'Sterling Law Group provides distinguished legal representation with a legacy of excellence. Schedule your confidential consultation today.',
-  generator: 'v0.app',
-  icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
-  },
+  title: siteConfig.seo.title,
+  description: siteConfig.seo.description,
 }
 
 export const viewport = {

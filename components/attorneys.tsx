@@ -5,40 +5,7 @@ import { siteConfig } from "@/config/site"
 import { Linkedin, Mail } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
-const attorneys = [
-  {
-    name: "Richard Sterling",
-    image: siteConfig.images.attorneys.richard,
-    title: "Founding Partner",
-    specialty: "Corporate Law & M&A",
-    bio: "Richard founded Sterling Law Group in 1988 after serving as General Counsel at a Fortune 100 company. With over 35 years of experience, he has led some of the most complex corporate transactions in the firm's history.",
-    education: "J.D., Harvard Law School · B.A., Yale University",
-  },
-  {
-    name: "Margaret Holloway",
-    image: siteConfig.images.attorneys.margaret,
-    title: "Senior Partner",
-    specialty: "Litigation & Trial Practice",
-    bio: "Margaret is one of the firm's most accomplished trial attorneys, having secured over $1.2 billion in verdicts and settlements for her clients. She is consistently recognized as one of the top litigators in the country.",
-    education: "J.D., Columbia Law School · B.S., Georgetown University",
-  },
-  {
-    name: "James Caldwell",
-    image: siteConfig.images.attorneys.james,
-    title: "Partner",
-    specialty: "Real Estate & Development",
-    bio: "James has dedicated his career to real estate law, representing developers, investors, and financial institutions in transactions totaling over $8 billion. He is a trusted advisor to New York's most prominent real estate families.",
-    education: "J.D., NYU School of Law · B.A., Cornell University",
-  },
-  {
-    name: "Elena Vasquez",
-    image: siteConfig.images.attorneys.elena,
-    title: "Partner",
-    specialty: "Employment & Labor Law",
-    bio: "Elena is a fierce advocate for workplace justice, representing both individuals and companies in high-stakes employment matters. She has argued before the EEOC and federal courts throughout the country.",
-    education: "J.D., Stanford Law School · B.A., University of California, Berkeley",
-  },
-]
+const attorneys = siteConfig.attorneys
 
 export function Attorneys() {
   return (

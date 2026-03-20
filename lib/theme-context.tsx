@@ -1,6 +1,7 @@
 "use client"
 
 import { createContext, useContext, useState, ReactNode } from "react"
+import { siteConfig } from "@/config/site"
 
 export type Theme = "prestige" | "minimal" | "modern" | "dark" | "forest" | "ivory" | "slate" | "burgundy"
 
@@ -11,7 +12,7 @@ interface ThemeContextType {
 }
 
 const ThemeContext = createContext<ThemeContextType>({
-  theme: "prestige",
+  theme: siteConfig.defaultTheme as Theme,
   setTheme: () => {},
   isDark: false,
 })
@@ -19,7 +20,8 @@ const ThemeContext = createContext<ThemeContextType>({
 const darkThemes: Theme[] = ["dark"]
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
-  const [theme, setTheme] = useState<Theme>("prestige")
+  const [theme, setTheme] = useState<Theme>(siteConfig.defaultTheme as Theme)
+
 
   const themeClass: Record<Theme, string> = {
     prestige: "",

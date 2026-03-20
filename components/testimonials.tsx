@@ -1,40 +1,12 @@
 'use client'
 
 import * as React from 'react'
+import { siteConfig } from "@/config/site"
 import { Quote, Star, ChevronLeft, ChevronRight } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { Button } from '@/components/ui/button'
 
-const testimonials = [
-  {
-    quote: "Sterling Law Group transformed what seemed like an impossible situation into a favorable outcome. Their strategic approach and attention to detail were nothing short of extraordinary.",
-    author: 'Robert Hartley',
-    title: 'CEO, Hartley Industries',
-    case: 'Corporate Acquisition',
-    rating: 5,
-  },
-  {
-    quote: "During the most difficult time in my life, the attorneys at Sterling provided not just legal expertise, but genuine compassion. They guided me through my divorce with dignity and achieved results beyond my expectations.",
-    author: 'Margaret Chen',
-    title: 'Private Client',
-    case: 'Family Law Matter',
-    rating: 5,
-  },
-  {
-    quote: "The estate planning team at Sterling helped us create a comprehensive strategy that will protect our family for generations. Their knowledge and professionalism are unmatched.",
-    author: 'William & Sarah Thompson',
-    title: 'Business Owners',
-    case: 'Estate Planning',
-    rating: 5,
-  },
-  {
-    quote: "When we faced a complex commercial litigation that threatened our company, Sterling Law Group assembled a brilliant team that fought for us every step of the way. The outcome exceeded all expectations.",
-    author: 'David Morrison',
-    title: 'Founder, Morrison Tech',
-    case: 'Commercial Litigation',
-    rating: 5,
-  },
-]
+const testimonials = siteConfig.testimonials
 
 export function Testimonials() {
   const [currentIndex, setCurrentIndex] = React.useState(0)
